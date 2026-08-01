@@ -1,6 +1,6 @@
 package com.bank.exception;
 
-public class InsufficientBalanceException extends Exception{
+public class InsufficientBalanceException extends Exception {
 
     public InsufficientBalanceException(String message) {
         super(message);

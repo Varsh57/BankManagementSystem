@@ -3,6 +3,7 @@ package com.bank;
 import com.bank.exception.AccountNotFoundException;
 import com.bank.service.BankService;
 import com.bank.model.Account;
+
 import java.util.Scanner;
 
 public class Main {
@@ -35,12 +36,12 @@ public class Main {
                     int accountNumber = scan.nextInt();
 
                     System.out.println("Enter your accountHolder name: ");
-                    String name =  scan.next();
+                    String name = scan.next();
 
                     System.out.println("Enter your balance: ");
                     double balance = scan.nextDouble();
 
-                    Account account = new Account( accountNumber,name,balance);
+                    Account account = new Account(accountNumber, name, balance);
                     bankService.createAccount(account);
                     break;
 
@@ -51,15 +52,14 @@ public class Main {
 
                 case 3:
                     System.out.println("Enter your accountNumber: ");
-                     accountNumber = scan.nextInt();
-                     try{
-                    Account account1= bankService.searchAccount(accountNumber);
-                    System.out.println(account1);
+                    accountNumber = scan.nextInt();
+                    try {
+                        Account account1 = bankService.searchAccount(accountNumber);
+                        System.out.println(account1);
 
+                    } catch (AccountNotFoundException e) {
+                        System.out.println(e.getMessage());
                     }
-                     catch (AccountNotFoundException e) {
-                         System.out.println(e.getMessage());
-                     }
                     break;
 
                 case 4:
@@ -70,7 +70,7 @@ public class Main {
                     double deposit = scan.nextDouble();
 
 
-                    bankService.deposit(accountNumber,deposit);
+                    bankService.deposit(accountNumber, deposit);
                     break;
 
                 case 5:
@@ -80,7 +80,7 @@ public class Main {
                     System.out.println("Enter Withdraw amount: ");
                     double withdraw = scan.nextDouble();
 
-                    bankService.withdrawMoney(accountNumber,withdraw);
+                    bankService.withdrawMoney(accountNumber, withdraw);
                     break;
 
                 case 6:
@@ -104,7 +104,7 @@ public class Main {
                     System.out.println("Enter new account Holder name: ");
                     String updatename = scan.next();
 
-                    bankService.updateAccountHolderName(accountNumber,updatename);
+                    bankService.updateAccountHolderName(accountNumber, updatename);
                     break;
 
                 case 9:
@@ -117,7 +117,7 @@ public class Main {
                     System.out.println("Enter the amount");
                     double amount = scan.nextDouble();
 
-                    bankService.transferMoney(fromAccountNumber,toAccountNumber,amount);
+                    bankService.transferMoney(fromAccountNumber, toAccountNumber, amount);
                     break;
 
                 case 10:
@@ -133,7 +133,7 @@ public class Main {
                 default:
                     System.out.println("Invalid choice");
             }
-        }while (choice != 11);
+        } while (choice != 11);
         scan.close();
     }
 }
