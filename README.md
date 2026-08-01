@@ -1,6 +1,8 @@
 # 🏦 Bank Management System
 
-A console-based Bank Management System developed using **Java**, **Hibernate ORM**, and **MySQL**. This project demonstrates core banking operations with database persistence.
+# 🏦 Bank Management System
+
+A console-based Bank Management System built using **Java**, **Hibernate ORM**, **Maven**, and **MySQL**. The application supports essential banking operations with persistent data storage through Hibernate.
 
 ## ✨ Features
 
@@ -41,10 +43,10 @@ src
 
 ## 🚀 Future Enhancements
 
-- Transaction History
-- Spring Boot REST API
-- User Authentication
-- Role-Based Access
+- Convert the application into a Spring Boot project
+- Develop REST APIs
+- Add User Authentication
+- Implement Role-Based Access Control
 
 ## 👩‍💻 Author
 
