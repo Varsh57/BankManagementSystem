@@ -5,46 +5,9 @@ import com.bank.service.BankService;
 import com.bank.model.Account;
 import java.util.Scanner;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
         BankService bankService = new BankService();
-/*
-        Account a1 = new Account(1234, "Varshini", 5000.58);
-        Account a2 = new Account(8796, "Varun", 7890.76);
-        Account a3 = new Account(3480, "Raja", 6543.70);
-
-        bankService.createAccount(a1);
-        bankService.createAccount(a2);
-        bankService.createAccount(a3);
-
-        System.out.println("==================================");
-        System.out.println("created accounts are: ");
-        System.out.println();
-        bankService.displayAllAccounts();
-        System.out.println("-----------------------------------------");
-        Account result = bankService.searchAccount(9999);
-
-        if (result != null) {
-            System.out.println(result);
-        }
-        else {
-            System.out.println("Account not found");
-        }
-
-        bankService.deposit(1234,3000);
-        System.out.println("------------------------------------");
-        bankService.withdrawMoney(8796,9000);
-        System.out.println("_____________________________________");
-        bankService.deleteAccount(4480);
-        System.out.println("-------------------------------------");
-        bankService.checkBalance(1234);
-        System.out.println("--------------------------------------");
-        bankService.updateAccountHolderName(1234,"Varshini F.Patil");
-
-
-        */
 
         Scanner scan = new Scanner(System.in);
         int choice;
