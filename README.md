@@ -1,18 +1,22 @@
 # 🏦 Bank Management System
 
-A console-based Bank Management System built using **Java**, **Hibernate ORM**, **Maven**, and **MySQL**. The application supports essential banking operations with persistent data storage through Hibernate.
+A console-based **Bank Management System** built using **Java**, **Hibernate ORM**, **Maven**, and **MySQL**. This application provides essential banking operations with persistent data storage using Hibernate ORM.
+
+---
 
 ## ✨ Features
 
-- Create Account
-- Search Account
-- Deposit Money
-- Withdraw Money
-- Transfer Money
-- Check Balance
-- Update Account Holder Name
-- Delete Account
-- Display All Accounts
+- ✅ Create Account
+- ✅ Search Account
+- ✅ Deposit Money
+- ✅ Withdraw Money
+- ✅ Transfer Money
+- ✅ Check Account Balance
+- ✅ Update Account Holder Name
+- ✅ Delete Account
+- ✅ Display All Accounts
+
+---
 
 ## 🛠️ Technologies Used
 
@@ -23,28 +27,35 @@ A console-based Bank Management System built using **Java**, **Hibernate ORM**, 
 - Git
 - GitHub
 
+---
+
 ## 📂 Project Structure
 
-```
+```text
 src
 ├── main
 │   ├── java
 │   │   └── com.bank
+│   │       ├── config
 │   │       ├── dao
+│   │       ├── exception
 │   │       ├── model
 │   │       ├── service
-│   │       ├── exception
-│   │       └── util
+│   │       ├── util
+│   │       └── Main.java
 │   └── resources
 │       └── hibernate.cfg.xml
 ```
 
+---
+
 ## 🚀 Future Enhancements
 
 - Convert the application into a Spring Boot project
-- Develop REST APIs
-- Add User Authentication
-- Implement Role-Based Access Control
+- Develop RESTful APIs
+- Improve the User Interface (UI)
+
+---
 
 ## 👩‍💻 Author
 
