@@ -1,7 +1,5 @@
 # 🏦 Bank Management System
 
-# 🏦 Bank Management System
-
 A console-based Bank Management System built using **Java**, **Hibernate ORM**, **Maven**, and **MySQL**. The application supports essential banking operations with persistent data storage through Hibernate.
 
 ## ✨ Features
